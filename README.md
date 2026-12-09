@@ -111,6 +111,7 @@ Leadership • Team Management • Communication • Event Coordination
 
 <p align="center">
   <img alt="Contribution graph" src="https://ghchart.rshah.org/2ea44f/SukritiChauhan" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ea44f,100:00C9A7&height=100&section=footer" width="100%" />
 </p>
 
 <div align="center">
