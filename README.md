@@ -1,16 +1,11 @@
-<div align="center">
-  <img
-    src="./original-a77e623a0e1a5c754153f9e089972e6e.gif"
-    alt="Header animation"
-    width="100%"
-  />
-</div>
+Hi, I'm Sukriti Chauhan 👋
 
-# Sukriti Chauhan
+<p align="center">
+  <img src="./original-a77e623a0e1a5c754153f9e089972e6e.gif" alt="Header animation" width="75%" />
+</p>
 
 CSE (AI & ML) Sophomore • Full-Stack Development • Machine Learning
 
-</div>
 
 ---
 
