@@ -68,7 +68,7 @@
 
 ## Soft Skills
 
-Leadership • Team Management • Communication • Event Coordination
+Problem Solving • Analytical Thinking • Team Collaboration • Leadership • Technical Communication • Adaptability
 
 ---
 
