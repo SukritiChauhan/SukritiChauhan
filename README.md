@@ -1,10 +1,10 @@
-<p align="center">
+<div align="center">
   <img
-    src="https://raw.githubusercontent.com/SukritiChauhan/SukritiChauhan/main/assets/original-a77e623a0e1a5c754153f9e089972e6e.gif"
-    alt="Sukriti's animated header"
+    src="./original-a77e623a0e1a5c754153f9e089972e6e.gif"
+    alt="Header animation"
     width="100%"
   />
-</p>
+</div>
 
 # Sukriti Chauhan
 
