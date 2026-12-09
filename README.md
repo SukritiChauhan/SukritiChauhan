@@ -98,22 +98,11 @@ reinforcement learning at DRDO (ISSA), and I practise data structures and algori
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 ![Serverless](https://img.shields.io/badge/Serverless_architecture-FD5750?style=flat-square)
 
-**CS Fundamentals:** Data Structures and Algorithms (C++) • OOP • DBMS • Software Engineering and Design
-**Coursework:** DSA, OOP, DBMS, ML, NLP, Reinforcement Learning, Software Engineering
+**CS Fundamentals:
+** Data Structures and Algorithms (C++) • OOP • DBMS • Software Engineering and Design
+**Coursework:
+** DSA, OOP, DBMS, ML, NLP, Reinforcement Learning, Software Engineering
 
-## DSA Progress (C++)
-| Pattern | Status |
-|---|---|
-| Arrays and hashing | Done |
-| Sliding window, two pointers, binary search | In progress |
-| Linked list, stack, trees, heap, graphs, backtracking, DP | Upcoming |
-
-Solutions with approach and time/space complexity: [dsa-cpp-leetcode](https://github.com/SukritiChauhan/dsa-cpp-leetcode)
-
-## Achievements and Leadership
-- **Hack4Delhi Finalist**: top 30 of 200+ teams (NSUT IEEE x HN India), Mar 2026
-- **Shefi Scholar Season 16**: globally selected for a Web3 / Blockchain / DeFi / AI fellowship, Mar - Apr 2026
-- **IEEE-MAIT PR Lead**: led a 5-member team in a 1,000+ member society and drove a 30% rise in event registrations
 
 ## Connect With Me
-[LinkedIn]([your link]) • [LeetCode]([your link]) • shakuntalasukriti@gmail.com
+ • shakuntalasukriti@gmail.com
