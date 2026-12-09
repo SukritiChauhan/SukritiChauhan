@@ -24,17 +24,6 @@ reinforcement learning at DRDO (ISSA), and I practise data structures and algori
 | **Trustworthy ML and AI safety** | Uncertainty and calibration (ECE, NLL), robustness under noise and blur, out-of-distribution detection (SVHN AUROC), valid-action masking in RL |
 | **Application security and reliability** | IP-based rate limiting (sliding window, 429 with retry headers), honeypot bot protection, role-based access control, deterministic rule engine separated from the LLM layer |
 
-## Experience
-**Summer Intern, Reinforcement Learning** | ISSA, DRDO, Ministry of Defence | Jun - Jul 2026
-- Q-learning battle simulation on a hexagonal-grid, multi-agent environment (Python, Redis, PyQt5)
-- Role-based action masking so agents choose only valid actions
-- Feature-extraction pipeline, tile-coded state encoding, epsilon-greedy policy, reward model and Bellman-update Q-table
-- Supported the RL data layer (in-memory store with LRU eviction, Q-value service) and Ubuntu GPU workstation setup
-
-<p align="center">
-  <img src="assets/q-learning-agent.gif" width="380" alt="A Q-learning agent learning to reach a goal on a grid" /><br/>
-  <sub>A tabular Q-learning agent learning a path on a grid (illustration)</sub>
-</p>
 
 ## Featured Projects
 | Project | What it is | Stack |
