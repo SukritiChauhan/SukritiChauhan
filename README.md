@@ -1,97 +1,93 @@
-<h1 align="center">Hi, I'm Sukriti Chauhan</h1>
-<h3 align="center">B.Tech CSE (AI & ML) at MAIT • Software Engineering • Machine Learning • DSA in C++</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=620&lines=Software+engineer+%2B+ML+engineer+in+the+making;Trustworthy+ML%3A+uncertainty%2C+calibration%2C+robustness;Full-stack+AI+apps+shipped+to+production;Solving+DSA+in+C%2B%2B+daily" alt="Typing animation" />
-</p>
+<img src="assets/header.svg" alt="A small layered network with signals passing through it" width="100%" />
 
-<p align="center">
-  <img src="assets/contribution-robot.gif" alt="A small robot walking across a contribution grid" />
-</p>
+# Sukriti Chauhan
+
+CSE (AI & ML) Sophomore • Machine Learning • Full-Stack Development
+
+*Measuring what models don't know.*
+
+</div>
+
+---
 
 ## About Me
-Third-year B.Tech CSE (AI & ML) student at MAIT, IPU (CGPA 9.11). I build **full-stack AI applications**
-and study **trustworthy machine learning**: model uncertainty, calibration and robustness. I've worked on
-reinforcement learning at DRDO (ISSA), and I practise data structures and algorithms in C++ every day.
 
-**Looking for:** SDE and AI/ML engineering or research internships.
+- B.Tech CSE (AI & ML) sophomore at Maharaja Agrasen Institute of Technology, IPU (CGPA 9.11)
+- Interested in model uncertainty, calibration and robustness, alongside reinforcement learning
+- Building full-stack projects end to end, and practising data structures and algorithms in C++
+- PR Lead at IEEE-MAIT, leading a small team inside a large student society
+- Currently learning Spring Boot
 
-## Focus Areas
-| Area | What I've actually done |
-|---|---|
-| **Software engineering (SDE)** | Full-stack apps (React, Next.js, FastAPI, Node.js), REST APIs, deployed on Vercel and Render, DSA in C++, OOP, DBMS |
-| **Machine learning** | PyTorch and scikit-learn projects, reinforcement learning (Q-learning), NLP coursework |
-| **Trustworthy ML and AI safety** | Uncertainty and calibration (ECE, NLL), robustness under noise and blur, out-of-distribution detection (SVHN AUROC), valid-action masking in RL |
-| **Application security and reliability** | IP-based rate limiting (sliding window, 429 with retry headers), honeypot bot protection, role-based access control, deterministic rule engine separated from the LLM layer |
+---
 
+## Languages
+
+![Python](https://img.shields.io/badge/-Python-30363d?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/-C++-30363d?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-30363d?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-30363d?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-30363d?style=flat-square&logo=typescript&logoColor=white)
+
+## AI & Machine Learning
+
+![PyTorch](https://img.shields.io/badge/-PyTorch-30363d?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-30363d?style=flat-square&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-30363d?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-30363d?style=flat-square&logo=pandas&logoColor=white)
+
+## Backend & APIs
+
+![FastAPI](https://img.shields.io/badge/-FastAPI-30363d?style=flat-square&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/-Spring_Boot-30363d?style=flat-square&logo=springboot&logoColor=white)
+![Next.js](https://img.shields.io/badge/-Next.js-30363d?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/-React-30363d?style=flat-square&logo=react&logoColor=white)
+
+## Databases & Data Stores
+
+![Supabase](https://img.shields.io/badge/-Supabase-30363d?style=flat-square&logo=supabase&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-30363d?style=flat-square&logo=redis&logoColor=white)
+
+## Developer Tools
+
+![Git](https://img.shields.io/badge/-Git-30363d?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-30363d?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-30363d?style=flat-square&logo=linux&logoColor=white)
+![Vercel](https://img.shields.io/badge/-Vercel-30363d?style=flat-square&logo=vercel&logoColor=white)
+
+## Soft Skills
+
+Leadership • Team Management • Communication • Event Coordination
+
+---
 
 ## Featured Projects
-| Project | What it is | Stack |
-|---|---|---|
-| [**Uncertainty and Calibration Benchmark on CIFAR-10**](https://github.com/SukritiChauhan/cifar10-uncertainty-benchmark) | Compares temperature scaling, MC dropout, TTA and 5-model ensembles over 5 seeds. Single-model ECE 0.029 to 0.007. Extended to ImageNet-pretrained ViT-tiny and ResNet-18. | PyTorch |
-| [**SpendLens: AI Spend Audit SaaS**](https://github.com/SukritiChauhan/spendlens) | Rule-based engine for financial figures plus a Groq LLM layer for reliable outputs. IP rate limiting (10 requests/hour, sliding window), honeypot bot protection, serverless on Vercel. [Live]([add link]) | Next.js, Supabase, Groq API, Upstash Redis, Vercel |
-| [**Delhi Waterlogging Predictor**](https://github.com/SukritiChauhan/delhi-waterlog) | Risk system for 289 Delhi wards: data pipeline, weighted risk-scoring model, FastAPI backend with `/predict` and `/predict/batch`, React frontend with Leaflet map and role-based access. Hack4Delhi finalist. [Live]([add link]) | React, FastAPI, Python, Scikit-learn, Render, Vercel |
-| [**DSA in C++**](https://github.com/SukritiChauhan/dsa-cpp-leetcode) | LeetCode solutions grouped by pattern, with brute force vs optimal approach and complexity | C++ |
 
-## Tech Stack
+- [**CIFAR-10 Uncertainty Benchmark**](https://github.com/SukritiChauhan/cifar10-uncertainty-benchmark) — Compared temperature scaling, MC dropout, test-time augmentation and ensembles on accuracy, calibration error and robustness (single-model ECE 0.029 to 0.007)
+- [**SpendLens**](https://github.com/SukritiChauhan/spendlens) — AI spend audit app where a rule-based engine produces the figures and an LLM layer handles the language, with IP-based rate limiting
+- [**Delhi Waterlogging Predictor**](https://github.com/SukritiChauhan/delhi-waterlog) — Waterlogging risk prediction for 289 Delhi wards with a FastAPI backend and an interactive map frontend (Hack4Delhi finalist)
+- [**DSA in C++**](https://github.com/SukritiChauhan/dsa-cpp-leetcode) — LeetCode solutions grouped by pattern, each with brute force vs optimal approach and complexity
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+---
 
-**Frameworks and Libraries**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+## GitHub Statistics
 
-**AI / ML Concepts**
-![Reinforcement Learning](https://img.shields.io/badge/Reinforcement_Learning-Q--learning-4B8BBE?style=flat-square)
-![NLP](https://img.shields.io/badge/NLP-6A5ACD?style=flat-square)
-![Uncertainty](https://img.shields.io/badge/Uncertainty_%26_Calibration-2E8B57?style=flat-square)
-![Robustness](https://img.shields.io/badge/Model_Robustness-8A2BE2?style=flat-square)
-![OOD Detection](https://img.shields.io/badge/OOD_Detection-AUROC-B22222?style=flat-square)
-![Calibration](https://img.shields.io/badge/Calibration-ECE_%7C_NLL-006400?style=flat-square)
-![Action Masking](https://img.shields.io/badge/Valid--Action_Masking-RL-4682B4?style=flat-square)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SukritiChauhan&layout=compact&hide_border=true&theme=github_dark&card_width=400" />
+    <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SukritiChauhan&layout=compact&hide_border=true&theme=default&card_width=400" />
+  </picture>
+</p>
 
-**Backend and APIs**
-![REST APIs](https://img.shields.io/badge/REST_APIs-0A66C2?style=flat-square)
-![Groq API](https://img.shields.io/badge/Groq_API-F55036?style=flat-square)
-![Rate Limiting](https://img.shields.io/badge/Rate_Limiting-Sliding_Window-C0392B?style=flat-square)
-![RBAC](https://img.shields.io/badge/Role--Based_Access_Control-34495E?style=flat-square)
-![Bot Protection](https://img.shields.io/badge/Bot_Protection-Honeypot-7F8C8D?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<p align="center">
+  <img alt="Contribution graph" src="https://ghchart.rshah.org/2f81f7/SukritiChauhan" width="100%" />
+</p>
 
-**Databases and Data Stores**
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-**Systems and Deployment**
-![Linux](https://img.shields.io/badge/Linux_(Ubuntu)-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker_(basics)-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![Serverless](https://img.shields.io/badge/Serverless_architecture-FD5750?style=flat-square)
-
-**CS Fundamentals:
-** Data Structures and Algorithms (C++) • OOP • DBMS • Software Engineering and Design
-**Coursework:
-** DSA, OOP, DBMS, ML, NLP, Reinforcement Learning, Software Engineering
-
+---
 
 ## Connect With Me
- • shakuntalasukriti@gmail.com
+
+[LinkedIn](https://www.linkedin.com/in/sukriti-chauhan-b46619344/) • [Email](mailto:shakuntalasukriti@gmail.com) • [LeetCode](https://leetcode.com/u/Sukriti_Chauhan/)
+
+*Building practical software that can be trusted.*
